@@ -1,0 +1,272 @@
+{
+  "runtime_seconds": 109.56,
+  "operational_settings": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "nms_iou": 0.45,
+    "match_iou": 0.5,
+    "max_det": 300
+  },
+  "component_error_summary": {
+    "total_misclassified_pairs_iou50": 207,
+    "top_misclassifications": [
+      {
+        "gt_class": "capacitor",
+        "pred_class": "resistor",
+        "count": 20
+      },
+      {
+        "gt_class": "resistor",
+        "pred_class": "capacitor",
+        "count": 14
+      },
+      {
+        "gt_class": "inductor",
+        "pred_class": "resistor",
+        "count": 14
+      },
+      {
+        "gt_class": "led",
+        "pred_class": "capacitor",
+        "count": 13
+      },
+      {
+        "gt_class": "transistor",
+        "pred_class": "ic",
+        "count": 11
+      },
+      {
+        "gt_class": "diode",
+        "pred_class": "capacitor",
+        "count": 10
+      },
+      {
+        "gt_class": "inductor",
+        "pred_class": "ic",
+        "count": 7
+      },
+      {
+        "gt_class": "capacitor",
+        "pred_class": "ic",
+        "count": 6
+      },
+      {
+        "gt_class": "inductor",
+        "pred_class": "capacitor",
+        "count": 5
+      },
+      {
+        "gt_class": "resistor",
+        "pred_class": "diode",
+        "count": 5
+      },
+      {
+        "gt_class": "diode",
+        "pred_class": "ic",
+        "count": 5
+      },
+      {
+        "gt_class": "ic",
+        "pred_class": "inductor",
+        "count": 5
+      },
+      {
+        "gt_class": "connector",
+        "pred_class": "button",
+        "count": 5
+      },
+      {
+        "gt_class": "switch",
+        "pred_class": "ic",
+        "count": 4
+      },
+      {
+        "gt_class": "button",
+        "pred_class": "inductor",
+        "count": 4
+      },
+      {
+        "gt_class": "capacitor",
+        "pred_class": "clock",
+        "count": 4
+      },
+      {
+        "gt_class": "inductor",
+        "pred_class": "diode",
+        "count": 3
+      },
+      {
+        "gt_class": "resistor",
+        "pred_class": "ic",
+        "count": 3
+      },
+      {
+        "gt_class": "ic",
+        "pred_class": "transistor",
+        "count": 3
+      },
+      {
+        "gt_class": "diode",
+        "pred_class": "transistor",
+        "count": 3
+      }
+    ],
+    "oob_gt_images_test": 14,
+    "gt_gt_max_det_300_images_test": 0,
+    "gt_capped_excess_objects_test": 0
+  },
+  "missing_verification_experiment_a_detection_induced": {
+    "evaluated_positive_gt_images": 120,
+    "expected_gt_objects_total": 3938,
+    "false_missing_objects_total": 639,
+    "false_missing_rate_pct": 16.23,
+    "images_flagged_review_required": 57,
+    "false_review_rate_pct": 47.5,
+    "top_false_missing_classes": [
+      {
+        "class_name": "resistor",
+        "false_missing_qty": 203
+      },
+      {
+        "class_name": "capacitor",
+        "false_missing_qty": 106
+      },
+      {
+        "class_name": "ic",
+        "false_missing_qty": 70
+      },
+      {
+        "class_name": "led",
+        "false_missing_qty": 52
+      },
+      {
+        "class_name": "connector",
+        "false_missing_qty": 48
+      },
+      {
+        "class_name": "inductor",
+        "false_missing_qty": 38
+      },
+      {
+        "class_name": "transistor",
+        "false_missing_qty": 32
+      },
+      {
+        "class_name": "pads",
+        "false_missing_qty": 29
+      },
+      {
+        "class_name": "diode",
+        "false_missing_qty": 21
+      },
+      {
+        "class_name": "switch",
+        "false_missing_qty": 9
+      },
+      {
+        "class_name": "button",
+        "false_missing_qty": 8
+      },
+      {
+        "class_name": "clock",
+        "false_missing_qty": 8
+      },
+      {
+        "class_name": "fuse",
+        "false_missing_qty": 5
+      },
+      {
+        "class_name": "transducer",
+        "false_missing_qty": 4
+      },
+      {
+        "class_name": "pins",
+        "false_missing_qty": 2
+      }
+    ]
+  },
+  "missing_verification_experiment_b_controlled_shortage": {
+    "scenarios": [
+      {
+        "scenario": "B1_all_met_exact",
+        "true_shortage": 0,
+        "predicted_missing": 0,
+        "exact_shortage_match": true,
+        "overall_verdict": "PASS",
+        "reason": "All configured minimum component quantities are satisfied."
+      },
+      {
+        "scenario": "B2_above_minimum_ok",
+        "true_shortage": 0,
+        "predicted_missing": 0,
+        "exact_shortage_match": true,
+        "overall_verdict": "PASS",
+        "reason": "All configured minimum component quantities are satisfied."
+      },
+      {
+        "scenario": "B3_single_class_shortage",
+        "true_shortage": 2,
+        "predicted_missing": 2,
+        "exact_shortage_match": true,
+        "overall_verdict": "REVIEW REQUIRED",
+        "reason": "2 suspected missing components."
+      },
+      {
+        "scenario": "B4_multi_class_shortage",
+        "true_shortage": 5,
+        "predicted_missing": 5,
+        "exact_shortage_match": true,
+        "overall_verdict": "REVIEW REQUIRED",
+        "reason": "5 suspected missing components."
+      },
+      {
+        "scenario": "B5_complete_absence_one_cls",
+        "true_shortage": 3,
+        "predicted_missing": 3,
+        "exact_shortage_match": true,
+        "overall_verdict": "REVIEW REQUIRED",
+        "reason": "3 suspected missing components."
+      },
+      {
+        "scenario": "B6_zero_minimum_ignored",
+        "true_shortage": 0,
+        "predicted_missing": 0,
+        "exact_shortage_match": true,
+        "overall_verdict": "PASS",
+        "reason": "All configured minimum component quantities are satisfied."
+      },
+      {
+        "scenario": "B7_all_zero_incomplete",
+        "true_shortage": 0,
+        "predicted_missing": 0,
+        "exact_shortage_match": true,
+        "overall_verdict": "INCOMPLETE",
+        "reason": "No component classes are configured for verification. Include at least one positive minimum."
+      },
+      {
+        "scenario": "B8_compensated_totals_classwise",
+        "true_shortage": 2,
+        "predicted_missing": 2,
+        "exact_shortage_match": true,
+        "overall_verdict": "REVIEW REQUIRED",
+        "reason": "2 suspected missing components."
+      },
+      {
+        "scenario": "B9_excluded_class_ignored",
+        "true_shortage": 0,
+        "predicted_missing": 0,
+        "exact_shortage_match": true,
+        "overall_verdict": "PASS",
+        "reason": "All configured minimum component quantities are satisfied."
+      }
+    ],
+    "shortage_detection_confusion": {
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "TN": 5
+    },
+    "shortage_detection_precision": 1.0,
+    "shortage_detection_recall": 1.0
+  }
+}

@@ -1,0 +1,12 @@
+path: D:\PCB\Dataset\archive (1)\DeepPCB
+train: D:\PCB\Dataset\archive (1)\DeepPCB\images\train
+val: D:\PCB\Dataset\archive (1)\DeepPCB\images\val
+test: D:\PCB\PCB_AOI\research\v3_2\phase_2_model_evaluation\evaluation_configurations\filtered_lists\DeepPCB_test_filtered.txt
+nc: 6
+names:
+  0: open
+  1: short
+  2: mousebite
+  3: spur
+  4: copper
+  5: pin_hole

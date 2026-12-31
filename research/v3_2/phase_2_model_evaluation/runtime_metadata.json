@@ -1,0 +1,74 @@
+{
+  "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_capability": [
+    8,
+    9
+  ],
+  "ultralytics": "8.4.183",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "opencv": "5.0.0",
+  "pillow": "13.0.0",
+  "pyyaml": "6.0.3",
+  "checkpoints_before": {
+    "Component": {
+      "path": "D:\\PCB\\PCB_AOI\\models\\trained\\Component\\Component_best.pt",
+      "sha256_before": "577994f66b0cf960faf6f0cb943686517a35042b9d23d4bc4330c167dce5d151",
+      "size_bytes": 40533036,
+      "matches_phase1": true
+    },
+    "DeepPCB": {
+      "path": "D:\\PCB\\PCB_AOI\\models\\trained\\DeepPCB\\DeepPCB.pt",
+      "sha256_before": "eb5ff1b1b3b1c971595a9e091561708b7b8b512935683a77fac1a306d8d353f8",
+      "size_bytes": 40526636,
+      "matches_phase1": true
+    },
+    "DsPCBSD+": {
+      "path": "D:\\PCB\\PCB_AOI\\models\\trained\\DsPCBSD+\\DsPCBSD+.pt",
+      "sha256_before": "6a19bfc9b3eb9c9d96df109af6698046666780475af8d5e814a03f8254e8cb8c",
+      "size_bytes": 40538988,
+      "matches_phase1": true
+    },
+    "HRIPCB": {
+      "path": "D:\\PCB\\PCB_AOI\\models\\trained\\HRIPCB\\HRIPCB.pt",
+      "sha256_before": "f2655114136bfed6b7e7f762d811aec1c44e8b54acac476f8cc2b60894d2756e",
+      "size_bytes": 40529324,
+      "matches_phase1": true
+    },
+    "TDD-PCB": {
+      "path": "D:\\PCB\\PCB_AOI\\models\\trained\\TDD-PCB\\PDD-PCB-best.pt",
+      "sha256_before": "2c11b6dd5af33e11cc9e6024557cc9856882fa3787181aa906cbf8029f2e1a37",
+      "size_bytes": 40524972,
+      "matches_phase1": true
+    }
+  },
+  "prod_db_sha256_before": "188e3392b7e2a73edd8bfb46b664b9512c10eea88ecdfc583d33fc01f0f44486",
+  "checkpoints_after": {
+    "Component": {
+      "sha256_after": "577994f66b0cf960faf6f0cb943686517a35042b9d23d4bc4330c167dce5d151",
+      "unchanged": true
+    },
+    "DeepPCB": {
+      "sha256_after": "eb5ff1b1b3b1c971595a9e091561708b7b8b512935683a77fac1a306d8d353f8",
+      "unchanged": true
+    },
+    "DsPCBSD+": {
+      "sha256_after": "6a19bfc9b3eb9c9d96df109af6698046666780475af8d5e814a03f8254e8cb8c",
+      "unchanged": true
+    },
+    "HRIPCB": {
+      "sha256_after": "f2655114136bfed6b7e7f762d811aec1c44e8b54acac476f8cc2b60894d2756e",
+      "unchanged": true
+    },
+    "TDD-PCB": {
+      "sha256_after": "2c11b6dd5af33e11cc9e6024557cc9856882fa3787181aa906cbf8029f2e1a37",
+      "unchanged": true
+    }
+  },
+  "prod_db_sha256_after": "188e3392b7e2a73edd8bfb46b664b9512c10eea88ecdfc583d33fc01f0f44486",
+  "integrity_all_unchanged": true
+}

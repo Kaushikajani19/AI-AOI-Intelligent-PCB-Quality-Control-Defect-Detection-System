@@ -1,0 +1,436 @@
+[
+  {
+    "model": "Component",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\Component\\Component_best.pt",
+    "eval_label": "val_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\Component_eval.yaml",
+      "split": "val",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "Component_val_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 15.03,
+    "speed_ms": {
+      "preprocess": 0.434,
+      "inference": 12.331,
+      "loss": 0.001,
+      "postprocess": 1.226
+    }
+  },
+  {
+    "model": "Component",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\Component\\Component_best.pt",
+    "eval_label": "test_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\Component_eval.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "Component_test_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 11.38,
+    "speed_ms": {
+      "preprocess": 0.381,
+      "inference": 15.35,
+      "loss": 0.001,
+      "postprocess": 1.073
+    }
+  },
+  {
+    "model": "Component",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\Component\\Component_best.pt",
+    "eval_label": "test_no_parent_overlap",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\Component_test_filtered.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "Component_test_no_parent_overlap",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 9.82,
+    "speed_ms": {
+      "preprocess": 0.574,
+      "inference": 17.563,
+      "loss": 0.0,
+      "postprocess": 0.992
+    }
+  },
+  {
+    "model": "DeepPCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\DeepPCB\\DeepPCB.pt",
+    "eval_label": "val_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DeepPCB_eval.yaml",
+      "split": "val",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "DeepPCB_val_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 6.18,
+    "speed_ms": {
+      "preprocess": 0.481,
+      "inference": 14.397,
+      "loss": 0.001,
+      "postprocess": 1.224
+    }
+  },
+  {
+    "model": "DeepPCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\DeepPCB\\DeepPCB.pt",
+    "eval_label": "test_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DeepPCB_eval.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "DeepPCB_test_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 12.43,
+    "speed_ms": {
+      "preprocess": 0.399,
+      "inference": 13.782,
+      "loss": 0.001,
+      "postprocess": 1.149
+    }
+  },
+  {
+    "model": "DeepPCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\DeepPCB\\DeepPCB.pt",
+    "eval_label": "test_no_template_overlap",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DeepPCB_test_filtered.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "DeepPCB_test_no_template_overlap",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 9.02,
+    "speed_ms": {
+      "preprocess": 0.47,
+      "inference": 13.949,
+      "loss": 0.001,
+      "postprocess": 1.153
+    }
+  },
+  {
+    "model": "DsPCBSD+",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\DsPCBSD+\\DsPCBSD+.pt",
+    "eval_label": "val_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DsPCBSD+_eval.yaml",
+      "split": "val",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "DsPCBSD+_val_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 35.65,
+    "speed_ms": {
+      "preprocess": 0.329,
+      "inference": 13.572,
+      "loss": 0.001,
+      "postprocess": 1.17
+    }
+  },
+  {
+    "model": "DsPCBSD+",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\DsPCBSD+\\DsPCBSD+.pt",
+    "eval_label": "test_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DsPCBSD+_eval.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "DsPCBSD+_test_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 42.54,
+    "speed_ms": {
+      "preprocess": 0.338,
+      "inference": 13.533,
+      "loss": 0.001,
+      "postprocess": 1.181
+    }
+  },
+  {
+    "model": "DsPCBSD+",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\DsPCBSD+\\DsPCBSD+.pt",
+    "eval_label": "test_no_mae5_neardup",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DsPCBSD+_test_no_mae5_neardup.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "DsPCBSD+_test_no_mae5_neardup",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 43.32,
+    "speed_ms": {
+      "preprocess": 0.335,
+      "inference": 13.548,
+      "loss": 0.001,
+      "postprocess": 1.21
+    }
+  },
+  {
+    "model": "HRIPCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\HRIPCB\\HRIPCB.pt",
+    "eval_label": "val_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\HRIPCB_eval.yaml",
+      "split": "val",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "HRIPCB_val_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 13.9,
+    "speed_ms": {
+      "preprocess": 0.348,
+      "inference": 11.878,
+      "loss": 0.001,
+      "postprocess": 1.046
+    }
+  },
+  {
+    "model": "HRIPCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\HRIPCB\\HRIPCB.pt",
+    "eval_label": "test_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\HRIPCB_eval.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "HRIPCB_test_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 13.22,
+    "speed_ms": {
+      "preprocess": 0.32,
+      "inference": 11.714,
+      "loss": 0.001,
+      "postprocess": 1.112
+    }
+  },
+  {
+    "model": "TDD-PCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\TDD-PCB\\PDD-PCB-best.pt",
+    "eval_label": "val_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\TDD-PCB_eval.yaml",
+      "split": "val",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "TDD-PCB_val_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 80.82,
+    "speed_ms": {
+      "preprocess": 0.341,
+      "inference": 13.518,
+      "loss": 0.001,
+      "postprocess": 1.214
+    }
+  },
+  {
+    "model": "TDD-PCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\TDD-PCB\\PDD-PCB-best.pt",
+    "eval_label": "test_original",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\TDD-PCB_eval.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "TDD-PCB_test_original",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 50.86,
+    "speed_ms": {
+      "preprocess": 0.345,
+      "inference": 13.573,
+      "loss": 0.001,
+      "postprocess": 1.213
+    }
+  },
+  {
+    "model": "TDD-PCB",
+    "ckpt_path": "D:\\PCB\\PCB_AOI\\models\\trained\\TDD-PCB\\PDD-PCB-best.pt",
+    "eval_label": "test_dedup_exact",
+    "kwargs": {
+      "imgsz": 640,
+      "conf": 0.001,
+      "iou": 0.7,
+      "batch": 16,
+      "max_det": 300,
+      "half": false,
+      "agnostic_nms": false,
+      "plots": true,
+      "save_json": false,
+      "device": 0,
+      "workers": 0,
+      "verbose": false,
+      "data": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\TDD-PCB_test_dedup_exact.yaml",
+      "split": "test",
+      "project": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\val_runs",
+      "name": "TDD-PCB_test_dedup_exact",
+      "exist_ok": true
+    },
+    "elapsed_seconds": 50.32,
+    "speed_ms": {
+      "preprocess": 0.354,
+      "inference": 13.557,
+      "loss": 0.001,
+      "postprocess": 1.212
+    }
+  }
+]

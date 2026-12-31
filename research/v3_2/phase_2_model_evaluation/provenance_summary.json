@@ -1,0 +1,71 @@
+{
+  "provenance_by_dataset": {
+    "Component": {
+      "total_test": 122,
+      "counts_by_class": {
+        "CONFIRMED_COMMON_PARENT_BOARD": 28,
+        "SUSPECTED_NEAR_DUPLICATE_REVIEW": 11,
+        "UNKNOWN_PROVENANCE": 18,
+        "NO_DETECTED_OVERLAP_PROVENANCE_LIMITED": 65
+      },
+      "exposure_filtered_kept": 94,
+      "exposure_filtered_excluded": 28,
+      "strict_kept": 83,
+      "filtered_yaml": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\Component_test_filtered.yaml"
+    },
+    "DeepPCB": {
+      "total_test": 500,
+      "counts_by_class": {
+        "CONFIRMED_SHARED_BASE_TEMPLATE": 168,
+        "NO_DETECTED_OVERLAP": 332
+      },
+      "exposure_filtered_kept": 332,
+      "exposure_filtered_excluded": 168,
+      "strict_kept": 332,
+      "filtered_yaml": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DeepPCB_test_filtered.yaml"
+    },
+    "DsPCBSD+": {
+      "total_test": 2006,
+      "counts_by_class": {
+        "NO_DETECTED_OVERLAP": 1995,
+        "SUSPECTED_NEAR_DUPLICATE_REVIEW": 11
+      },
+      "exposure_filtered_kept": 2006,
+      "exposure_filtered_excluded": 0,
+      "strict_kept": 1995,
+      "filtered_yaml": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\DsPCBSD+_test_no_mae5_neardup.yaml",
+      "mae5_excluded_count": 7
+    },
+    "HRIPCB": {
+      "total_test": 204,
+      "counts_by_class": {
+        "CONFIRMED_SHARED_BASE_TEMPLATE": 204
+      },
+      "exposure_filtered_kept": 0,
+      "exposure_filtered_excluded": 204,
+      "strict_kept": 0
+    },
+    "TDD-PCB": {
+      "total_test": 2134,
+      "counts_by_class": {
+        "CONFIRMED_SHARED_BASE_TEMPLATE": 2126,
+        "EXACT_OVERLAP_TRAIN_OR_VAL": 8
+      },
+      "exposure_filtered_kept": 0,
+      "exposure_filtered_excluded": 2134,
+      "strict_kept": 0,
+      "dedup_exact_yaml": "D:\\PCB\\PCB_AOI\\research\\v3_2\\phase_2_model_evaluation\\evaluation_configurations\\TDD-PCB_test_dedup_exact.yaml",
+      "dedup_exact_kept": 2126,
+      "dedup_exact_excluded": 8
+    }
+  },
+  "dspcbsd_dhash0_mae_review": {
+    "total_hd0": 178,
+    "mae_lt_5": 10,
+    "mae_5_10": 9,
+    "mae_ge_10": 159,
+    "test_involved_hd0": 109,
+    "test_involved_mae_lt_5": 7,
+    "test_involved_mae_5_10": 5
+  }
+}

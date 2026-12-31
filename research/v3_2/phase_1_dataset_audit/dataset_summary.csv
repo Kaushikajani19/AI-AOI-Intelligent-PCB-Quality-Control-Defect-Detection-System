@@ -1,0 +1,16 @@
+dataset,split,folder_name,images_count,reported_images_count,count_diff_actual_minus_reported,image_extensions,label_files_count,annotated_objects,unique_classes_present,expected_nc,images_with_annotations,images_without_annotations,empty_label_files,missing_label_files,orphan_label_files,corrupted_images,missing_classes,avg_objects_per_image,annotation_issues_count,notes
+Component,train,train,670,670,0,"{"".png"": 215, "".jpg"": 451, "".jpeg"": 4}",670,21165,21,22,658,12,12,0,0,0,transducer,31.59,168,
+Component,val,valid,125,125,0,"{"".png"": 44, "".jpg"": 78, "".jpeg"": 3}",125,4566,19,22,122,3,3,0,0,0,"heatsink,transducer,transformer",36.528,37,
+Component,test,test,122,122,0,"{"".png"": 43, "".jpg"": 76, "".jpeg"": 3}",122,3938,20,22,120,2,2,0,0,0,"heatsink,transformer",32.279,34,
+DeepPCB,train,train,808,808,0,"{"".jpg"": 808}",808,5528,6,6,808,0,0,0,0,0,,6.842,0,
+DeepPCB,val,val,192,192,0,"{"".jpg"": 192}",192,1345,6,6,192,0,0,0,0,0,,7.005,0,
+DeepPCB,test,test,500,500,0,"{"".jpg"": 500}",500,3140,6,6,500,0,0,0,0,0,,6.28,0,
+DsPCBSD+,train,train,6575,6575,0,"{"".jpg"": 6575}",6575,13017,9,9,6575,0,0,0,0,0,,1.98,0,
+DsPCBSD+,val,val,1633,1633,0,"{"".jpg"": 1633}",1633,3167,9,9,1633,0,0,0,0,0,,1.939,0,
+DsPCBSD+,test,test,2006,2006,0,"{"".jpg"": 2006}",2051,4007,9,9,2006,0,0,0,45,0,,1.998,45,YAML omits test key
+HRIPCB,train,train,978,978,0,"{"".jpg"": 978}",978,4200,6,6,978,0,0,0,0,0,,4.294,0,
+HRIPCB,val,val,204,204,0,"{"".jpg"": 204}",204,824,6,6,204,0,0,0,0,0,,4.039,0,
+HRIPCB,test,test,204,204,0,"{"".jpg"": 204}",204,882,6,6,204,0,0,0,0,0,,4.324,0,YAML omits test key
+TDD-PCB,train,train,5120,5120,0,"{"".jpg"": 5120}",5120,10306,6,6,5120,0,0,0,0,0,,2.013,0,
+TDD-PCB,val,val,3414,3414,0,"{"".jpg"": 3414}",3414,7009,6,6,3414,0,0,0,0,0,,2.053,0,
+TDD-PCB,test,test,2134,2134,0,"{"".jpg"": 2134}",2134,4349,6,6,2134,0,0,0,0,0,,2.038,0,

@@ -1,0 +1,667 @@
+{
+  "checks": [
+    {
+      "name": "empty_reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sidebar_no_radio_circles",
+      "ok": true,
+      "detail": "radio_inputs=0"
+    },
+    {
+      "name": "sidebar_no_duplicate_nav",
+      "ok": true,
+      "detail": "autonav=0"
+    },
+    {
+      "name": "no_exception:new_inspection_initial",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "reject_empty_inspection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workflow_matched_inventory_pass",
+      "ok": true,
+      "detail": "Real Component_best.pt -> 45/45 PASS"
+    },
+    {
+      "name": "enlarge_image_dialog",
+      "ok": true,
+      "detail": "Dialog opened on click"
+    },
+    {
+      "name": "stale_result_cleared_on_profile_change",
+      "ok": true,
+      "detail": "Returned to READY after profile change"
+    },
+    {
+      "name": "workflow_missing_components_review",
+      "ok": true,
+      "detail": "2 suspected missing resistors -> REVIEW REQUIRED"
+    },
+    {
+      "name": "workflow_above_minimum_pass",
+      "ok": true,
+      "detail": "15 capacitors for minimum 13 -> PASS"
+    },
+    {
+      "name": "workflow_circuit_defects_fail",
+      "ok": true,
+      "detail": "Real DeepPCB.pt -> FAIL with detected defects"
+    },
+    {
+      "name": "workflow_combined_unconfirmed_incomplete",
+      "ok": true,
+      "detail": "Unconfirmed same-PCB withheld board-level PASS/FAIL"
+    },
+    {
+      "name": "pair_reset",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_exception:pcb_profiles",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "golden_reference_auto_detect",
+      "ok": true,
+      "detail": "Real golden detection table populated"
+    },
+    {
+      "name": "redetect_requires_review",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "golden_save",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_exception:dashboard",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "dashboard_reconciled_5_of_5",
+      "ok": true,
+      "detail": "All 5 statuses reconciled"
+    },
+    {
+      "name": "no_exception:inspection_history",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "history_filter",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_exception:analytics",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "analytics_filters",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_exception:reports",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "reports_generate_excel_ui",
+      "ok": true,
+      "detail": "INS-20261231-105418-7919.xlsx, 12358 bytes validated"
+    },
+    {
+      "name": "reports_generate_json_ui",
+      "ok": true,
+      "detail": "INS-20261231-105418-7919.json, 27130 bytes validated"
+    },
+    {
+      "name": "reports_generate_csv_ui",
+      "ok": true,
+      "detail": "INS-20261231-105418-7919.csv, 7242 bytes validated"
+    },
+    {
+      "name": "reports_generate_pdf_ui",
+      "ok": true,
+      "detail": "INS-20261231-105418-7919.pdf, 392411 bytes validated"
+    },
+    {
+      "name": "second_excel_size",
+      "ok": true,
+      "detail": "INS-20261231-105400-757F.xlsx, 11560 bytes validated"
+    },
+    {
+      "name": "no_exception:settings",
+      "ok": true,
+      "detail": "exceptions=0"
+    },
+    {
+      "name": "runtime_devices",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "layout:1366x768:Dashboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:Dashboard",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1366x768:PCB Profiles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:PCB Profiles",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1366x768:New Inspection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:New Inspection",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1366x768:Inspection History",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:Inspection History",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1366x768:Analytics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:Analytics",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1366x768:Reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:Reports",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1366x768:Settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1366x768:Settings",
+      "ok": true,
+      "detail": "sw=1066, cw=1066, docSw=1366, docCw=1366"
+    },
+    {
+      "name": "layout:1440x900:Dashboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:Dashboard",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1440x900:PCB Profiles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:PCB Profiles",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1440x900:New Inspection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:New Inspection",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1440x900:Inspection History",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:Inspection History",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1440x900:Analytics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:Analytics",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1440x900:Reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:Reports",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1440x900:Settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1440x900:Settings",
+      "ok": true,
+      "detail": "sw=1140, cw=1140, docSw=1440, docCw=1440"
+    },
+    {
+      "name": "layout:1920x1080:Dashboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:Dashboard",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    },
+    {
+      "name": "layout:1920x1080:PCB Profiles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:PCB Profiles",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    },
+    {
+      "name": "layout:1920x1080:New Inspection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:New Inspection",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    },
+    {
+      "name": "layout:1920x1080:Inspection History",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:Inspection History",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    },
+    {
+      "name": "layout:1920x1080:Analytics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:Analytics",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    },
+    {
+      "name": "layout:1920x1080:Reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:Reports",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    },
+    {
+      "name": "layout:1920x1080:Settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewport:1920x1080:Settings",
+      "ok": true,
+      "detail": "sw=1620, cw=1620, docSw=1920, docCw=1920"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "05_new_inspection.png",
+      "height": 964,
+      "stitched": true,
+      "slices": 2
+    },
+    {
+      "file": "06_requirements_met.png",
+      "height": 2563,
+      "stitched": true,
+      "slices": 3
+    },
+    {
+      "file": "07_missing_components.png",
+      "height": 2563,
+      "stitched": true,
+      "slices": 3
+    },
+    {
+      "file": "08_above_minimum.png",
+      "height": 2563,
+      "stitched": true,
+      "slices": 3
+    },
+    {
+      "file": "09_circuit_defects.png",
+      "height": 2339,
+      "stitched": true,
+      "slices": 3
+    },
+    {
+      "file": "02_saved_profiles.png",
+      "height": 1167,
+      "stitched": true,
+      "slices": 2
+    },
+    {
+      "file": "03_manual_registration.png",
+      "height": 1653,
+      "stitched": true,
+      "slices": 2
+    },
+    {
+      "file": "04_golden_registration.png",
+      "height": 2309,
+      "stitched": true,
+      "slices": 3
+    },
+    {
+      "file": "01_dashboard.png",
+      "height": 1462,
+      "stitched": true,
+      "slices": 2
+    },
+    {
+      "file": "10_inspection_history.png",
+      "height": 2584,
+      "stitched": true,
+      "slices": 3
+    },
+    {
+      "file": "11_analytics.png",
+      "height": 1392,
+      "stitched": true,
+      "slices": 2
+    },
+    {
+      "file": "12_reports.png",
+      "height": 900,
+      "stitched": false
+    },
+    {
+      "file": "13_settings.png",
+      "height": 1694,
+      "stitched": true,
+      "slices": 2
+    }
+  ],
+  "viewports": {
+    "1366x768": {
+      "Dashboard": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      },
+      "PCB Profiles": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      },
+      "New Inspection": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      },
+      "Inspection History": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      },
+      "Analytics": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      },
+      "Reports": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      },
+      "Settings": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1066,
+          "cw": 1066,
+          "docSw": 1366,
+          "docCw": 1366
+        }
+      }
+    },
+    "1440x900": {
+      "Dashboard": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      },
+      "PCB Profiles": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      },
+      "New Inspection": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      },
+      "Inspection History": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      },
+      "Analytics": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      },
+      "Reports": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      },
+      "Settings": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1140,
+          "cw": 1140,
+          "docSw": 1440,
+          "docCw": 1440
+        }
+      }
+    },
+    "1920x1080": {
+      "Dashboard": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      },
+      "PCB Profiles": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      },
+      "New Inspection": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      },
+      "Inspection History": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      },
+      "Analytics": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      },
+      "Reports": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      },
+      "Settings": {
+        "no_exception": true,
+        "no_h_overflow": true,
+        "metrics": {
+          "sw": 1620,
+          "cw": 1620,
+          "docSw": 1920,
+          "docCw": 1920
+        }
+      }
+    }
+  },
+  "combined_xlsx_size": 12358
+}

@@ -1,0 +1,12 @@
+path: D:\PCB\Dataset\archive (1)\TDD-PCB
+train: D:\PCB\Dataset\archive (1)\TDD-PCB\images\train
+val: D:\PCB\Dataset\archive (1)\TDD-PCB\images\val
+test: D:\PCB\PCB_AOI\research\v3_2\phase_2_model_evaluation\evaluation_configurations\filtered_lists\TDD-PCB_test_dedup_exact.txt
+nc: 6
+names:
+  0: missing_hole
+  1: mouse_bite
+  2: open_circuit
+  3: short
+  4: spur
+  5: spurious_copper

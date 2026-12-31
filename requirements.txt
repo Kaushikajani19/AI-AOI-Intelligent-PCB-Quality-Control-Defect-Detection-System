@@ -1,0 +1,27 @@
+# PCB AOI Suite (V3.1.1) — Runtime Dependencies
+# Verified on Python 3.12 (Windows)
+#
+# IMPORTANT — PyTorch installation (choose CPU or CUDA BEFORE installing ultralytics):
+#   CUDA 12.6 GPU (host development env — torch 2.14.1+cu126, RTX 4060 Laptop GPU):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   CPU-only (clean isolated env — torch 2.16.0+cpu):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#
+# Note: pandas is pinned <3.0.0 and requires pytz (tested with pandas 2.2.3 + numpy 2.2.6
+# on host CUDA env, and pandas 2.3.3 + numpy 2.5.5 on clean CPU env).
+# Avoid pandas 3.0.x until NumPy C-API compatibility is independently verified.
+# Development/browser-validation packages (including pypdf) live in requirements-dev.txt.
+
+streamlit>=1.67.0,<2.0.0
+pandas>=2.2.0,<3.0.0
+pytz>=2024.1
+numpy>=2.0.0,<3.0.0
+PyYAML>=6.0.0,<7.0.0
+Pillow>=10.0.0
+reportlab>=4.0.0
+openpyxl>=3.1.0,<4.0.0
+altair>=5.0.0,<7.0.0
+opencv-python>=4.9.0
+torch>=2.1
+torchvision>=0.16
+ultralytics>=8.4.183,<9

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCB AOI Suite V3.1.0 — Engineering & Architecture Diagrams</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --border: #334155;
+      --primary: #38bdf8;
+      --secondary: #34d399;
+      --accent: #f59e0b;
+      --danger: #f87171;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 28px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+    .nav-btn {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      transition: all 0.2s ease;
+    }
+    .nav-btn:hover, .nav-btn.active {
+      background: var(--primary);
+      color: #0f172a;
+      border-color: var(--primary);
+    }
+    .diagram-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .badge-needed { background: rgba(52, 211, 153, 0.2); color: var(--secondary); border: 1px solid var(--secondary); }
+    .badge-adapted { background: rgba(245, 158, 11, 0.2); color: var(--accent); border: 1px solid var(--accent); }
+    .card-desc {
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+    .diagram-container {
+      background: #090d16;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      overflow-x: auto;
+      display: flex;
+      justify-content: center;
+    }
+    .actions-bar {
+      margin-top: 16px;
+      display: flex;
+      gap: 12px;
+      justify-content: flex-end;
+    }
+    .action-btn {
+      background: #334155;
+      color: #ffffff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+    }
+    .action-btn:hover {
+      background: var(--primary);
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🔬 PCB AOI Suite V3.1.0 — Engineering & Software Diagrams</h1>
+    <p class="subtitle">Complete visual documentation for Academic Reports, Project Defense, and Engineering Architecture</p>
+  </header>
+
+  <div class="nav-tabs">
+    <button class="nav-btn active" onclick="scrollToId('sec-dfd')">1. Data Flow Diagram (DFD)</button>
+    <button class="nav-btn" onclick="scrollToId('sec-class')">2. Class Diagram</button>
+    <button class="nav-btn" onclick="scrollToId('sec-usecase')">3. Use Case Diagram</button>
+    <button class="nav-btn" onclick="scrollToId('sec-activity')">4. Activity Diagram</button>
+    <button class="nav-btn" onclick="scrollToId('sec-sequence')">5. Sequence Diagram</button>
+    <button class="nav-btn" onclick="scrollToId('sec-erd')">6. Entity Data Model</button>
+    <button class="nav-btn" onclick="scrollToId('sec-menu')">7. Menu / UI Hierarchy Diagram</button>
+  </div>
+
+<div id="sec-dfd" class="diagram-card"><div class="card-header"><div class="card-title">1. Data flow</div></div><div class="diagram-container"><pre class="mermaid">
+flowchart LR
+    A[Uploaded images] --> B[YOLO predictions]
+    B --> C[Class counts]
+    P[Approved minimums] --> D[Shortages per class]
+    C --> D
+    D --> E[Decision engine]
+    B --> F[Circuit findings] --> E
+    E --> G[(SQLite)] --> H[PDF / Excel / CSV / JSON]
+</pre></div></div>
+<div id="sec-class" class="diagram-card"><div class="card-header"><div class="card-title">2. Responsibilities</div></div><div class="diagram-container"><pre class="mermaid">
+classDiagram
+    ModelManager --> YOLO
+    InventoryChecker : compare()
+    DecisionEngine : evaluate_component_channel()
+    DecisionEngine : evaluate_circuit_channel()
+    DecisionEngine ..> InventoryChecker : uses comparison
+    InspectionRepository ..> DecisionEngine : persists result
+</pre></div></div>
+<div id="sec-usecase" class="diagram-card"><div class="card-header"><div class="card-title">3. Operator actions</div></div><div class="diagram-container"><pre class="mermaid">
+flowchart LR
+    User --> Manual[Define manual minimums] --> Approval
+    User --> Golden[Review golden detections] --> Approval
+    User --> Inspect[Inspect components or circuits]
+    User --> Confirm[Confirm combined image pair]
+    User --> Reports[Export saved inspection]
+</pre></div></div>
+<div id="sec-activity" class="diagram-card"><div class="card-header"><div class="card-title">4. Component decision after successful inference</div></div><div class="diagram-container"><pre class="mermaid">
+flowchart TD
+    A{Approved reference?} -->|No| B[Detection only]
+    A -->|Yes| C{Valid positive requirements?}
+    C -->|No| D[Incomplete]
+    C -->|Yes| E{Any class below minimum?}
+    E -->|Yes| F[Review required]
+    E -->|No| G[Pass]
+</pre></div></div>
+<div id="sec-sequence" class="diagram-card"><div class="card-header"><div class="card-title">5. Combined inspection</div></div><div class="diagram-container"><pre class="mermaid">
+sequenceDiagram
+    Operator->>UI: Upload images and set correspondence
+    UI->>Models: Predict with requested device
+    Models-->>UI: Detections and runtime per channel
+    UI->>Decision: Comparison, circuit findings and confirmation
+    Decision-->>UI: Independent and overall statuses
+    UI->>SQLite: Store snapshot and policy in transaction
+</pre></div></div>
+<div id="sec-erd" class="diagram-card"><div class="card-header"><div class="card-title">6. Logical records</div></div><div class="diagram-container"><pre class="mermaid">
+erDiagram
+    PROFILE ||--o{ REQUIREMENT : configures
+    PROFILE o|--o{ INSPECTION : references
+    INSPECTION ||--o{ COMPARISON : snapshots
+    INSPECTION ||--o{ DETECTION : records
+    INSPECTION {
+        string verification_policy
+        string runtime_json
+        string overall_status
+    }
+</pre></div></div>
+<div id="sec-menu" class="diagram-card"><div class="card-header"><div class="card-title">7. Streamlit pages</div></div><div class="diagram-container"><pre class="mermaid">
+flowchart LR
+    Sidebar --> Dashboard
+    Sidebar --> P[PCB Profiles]
+    Sidebar --> N[New Inspection]
+    Sidebar --> H[Inspection History]
+    Sidebar --> Analytics
+    Sidebar --> Reports
+    Sidebar --> Settings
+</pre></div></div>
+  <script>
+    mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+    function scrollToId(id) {
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      event.target.classList.add('active');
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

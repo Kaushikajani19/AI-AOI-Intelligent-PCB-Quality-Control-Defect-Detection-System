@@ -1,0 +1,7 @@
+# PCB AOI Suite (V3.1.1) — Development & Automated Testing Dependencies
+-r requirements.txt
+
+pytest>=8.0.0
+playwright>=1.45.0
+# Required for PDF content verification inside browser report tests (tests/run_v31_ui.py)
+pypdf>=5.0
