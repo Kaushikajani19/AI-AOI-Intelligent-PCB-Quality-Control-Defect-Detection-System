@@ -8,8 +8,9 @@ venv/
 env/
 .ipynb_checkpoints/
 
-# Streamlit configurations
-.streamlit/
+# Streamlit local secrets/overrides (keep config.toml tracked for theme & navigation)
+.streamlit/*
+!.streamlit/config.toml
 
 # Temporary and served run files
 logs/
